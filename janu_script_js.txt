@@ -1,12 +1,15 @@
 const screens = [...document.querySelectorAll(".screen")];
-function show(id){
+function show(id)
+{
   screens.forEach(s => s.classList.toggle("active", s.id === id));
   window.scrollTo({top:0,behavior:"smooth"});
 }
-function confetti(count=90){
+function confetti(count=90)
+{
   const layer=document.getElementById("confetti");
   const colors=["#f5c987","#ff9eb9","#b9f1df","#c6b7ff","#ffffff"];
-  for(let i=0;i<count;i++){
+  for(let i=0;i<count;i++)
+  {
     const bit=document.createElement("i");
     bit.className="confetti";
     bit.style.left=Math.random()*100+"%";
